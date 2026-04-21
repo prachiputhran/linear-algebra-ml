@@ -1,1 +1,1 @@
-# Linear Algebra for ML
+# linear-algebra-ml
