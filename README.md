@@ -1,15 +1,25 @@
-# Linear Algebra for ML
+# 🧮 Linear Algebra for ML
 
-PCA, SVD, and eigendecomposition built from first principles 
-using only NumPy — no sklearn.
+A hands-on implementation of core linear algebra techniques used in ML, built **from first principles using NumPy** without `scikit-learn`.
 
-## What's covered
-- Eigendecomposition of a covariance matrix
-- SVD and low-rank matrix approximation
-- PCA implemented manually (center → cov → eigen → project)
-- PCA via SVD and verification they match
-- Explained variance plots
+## 📌 What's Covered
 
-## Run it
-pip install jupyter numpy matplotlib
+* Eigendecomposition
+* SVD and low-rank approximation
+* PCA from scratch
+* PCA using SVD with verification
+* Explained variance visualization
+
+## 🛠️ Tech Stack
+
+* Python
+* NumPy
+* Matplotlib
+* Jupyter Notebook
+
+## ▶️ Run
+
+```bash
+pip install numpy matplotlib jupyter
 jupyter notebook linear_algebra_ml.ipynb
+```
